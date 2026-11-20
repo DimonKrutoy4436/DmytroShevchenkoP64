@@ -13,6 +13,14 @@
     grid-template-areas: 
         "header menu"
         "hero"
-        "main image extra";
+        "main image extra"
+        "banner";
+}
+
+.grid-container {
+    display: grid;
+    border: 3px solid;
+    margin: 5px;
+    min-height: 800px;
 }
     
