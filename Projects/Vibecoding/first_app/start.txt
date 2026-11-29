@@ -1,0 +1,7 @@
+Hello, world
+
+ctrl + s - зберегти файл
+ctrl + c - copy
+ctrl + x - cut
+ctrl + a - виділити все
+ctrl + z - відмінити дію

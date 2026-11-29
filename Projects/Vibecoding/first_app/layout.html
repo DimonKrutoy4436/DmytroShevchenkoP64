@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Макет вебсайту</title>
+    <style>
+        /* Базові скидання та налаштування */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #ffffff;
+        }
+
+        /* 1. Світло-синій HEADER */
+        header {
+            width: 100%;
+            background-color: #87CEFA; /* Світло-синій */
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Основна контейнерна зона між HEADER та FOOTER */
+        .main-container {
+            display: flex;
+            flex: 1; /* Займає весь доступний простір по висоті */
+            width: 100%;
+        }
+
+        /* 2. Зелені бічні блоки ASIDE LEFT та ASIDE RIGHT */
+        aside {
+            background-color: #2E8B57; /* Зелений */
+            color: #ffffff;
+            width: 180px; /* Фіксована ширина бічних блоків */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 20px;
+            flex-shrink: 0;
+        }
+
+        /* 3. Центральна біла зона з відцентрованими картками */
+        main {
+            flex: 1; /* Займає весь простір між лівим і правим aside */
+            background-color: #ffffff;
+            padding: 30px;
+            display: flex;
+            justify-content: center; /* Центрування по горизонталі */
+            align-items: center;     /* Центрування по вертикалі */
+        }
+
+        /* Контейнер сітки для карток */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 180px); /* 3 однакові колонки */
+            gap: 25px; /* Відступи між картками */
+            justify-content: center;
+            align-content: center;
+            width: 100%;
+            max-width: 700px;
+        }
+
+        /* Світло-сірі картки (вертикальні прямокутники) */
+        .card {
+            background-color: #E0E0E0; /* Світло-сірий */
+            border-radius: 8px;
+            height: 220px; /* Фіксована висота вертикальної картки */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* 4. Жовтий FOOTER */
+        footer {
+            width: 100%;
+            background-color: #FFD700; /* Жовтий */
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Адаптивність для мобільних пристроїв */
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+            }
+
+            aside {
+                width: 100%;
+                padding: 15px;
+            }
+
+            .cards-grid {
+                grid-template-columns: repeat(2, 160px); /* На планшетах 2 картки в ряд */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .cards-grid {
+                grid-template-columns: 1fr; /* На телефонах 1 картка в ряд */
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка (HEADER) -->
+    <header>
+        HEADER
+    </header>
+
+    <!-- Основна частина (Зліва, Посередині, Справа) -->
+    <div class="main-container">
+        
+        <!-- Лівий зелений прямокутник -->
+        <aside class="aside-left">
+            ASIDE LEFT
+        </aside>
+
+        <!-- Центральна частина з 6 відцентрованими картками -->
+        <main>
+            <div class="cards-grid">
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+            </div>
+        </main>
+
+        <!-- Правий зелений прямокутник -->
+        <aside class="aside-right">
+            ASIDE RIGHT
+        </aside>
+
+    </div>
+
+    <!-- Підвал (FOOTER) -->
+    <footer>
+        FOOTER
+    </footer>
+
+</body>
+</html>
