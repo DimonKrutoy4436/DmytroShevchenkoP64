@@ -11,7 +11,6 @@ body {
     font-size: 14px;
 }
 
-/* Шапка */
 .top-header {
     display: flex;
     justify-content: space-between;
@@ -75,7 +74,7 @@ body {
     padding: 5px 8px;
 }
 
-/* Навігація */
+
 .repo-nav {
     display: flex;
     gap: 20px;
@@ -98,7 +97,6 @@ body {
     border-bottom: 2px solid rgb(247, 129, 102);
 }
 
-/* Заголовок репозиторію */
 .repo-banner {
     display: flex;
     justify-content: space-between;
@@ -147,7 +145,6 @@ body {
     font-size: 12px;
 }
 
-/* Основна сітка (Grid) */
 .layout-grid {
     display: grid;
     grid-template-columns: 3fr 1fr;
@@ -193,7 +190,6 @@ body {
     font-weight: bold;
 }
 
-/* Таблиця файлів */
 .files-box {
     border: 1px solid rgb(48, 54, 61);
     border-radius: 6px;
@@ -243,7 +239,6 @@ body {
     color: rgb(132, 141, 151);
 }
 
-/* Блок README */
 .readme-box {
     border: 1px solid rgb(48, 54, 61);
     border-radius: 6px;
@@ -268,7 +263,6 @@ body {
     font-size: 16px;
 }
 
-/* Сайдбар */
 .sidebar-section {
     border-bottom: 1px solid rgb(48, 54, 61);
     padding-bottom: 16px;
@@ -312,7 +306,6 @@ body {
     margin-top: 10px;
 }
 
-/* Прогрес-бар мов + Float */
 .lang-bar {
     display: flex;
     height: 8px;
@@ -339,7 +332,6 @@ body {
     float: right;
 }
 
-/* Аватарки та кольорові точки */
 .avatar-small {
     width: 28px;
     height: 28px;
@@ -378,7 +370,6 @@ body {
     color: rgb(86, 61, 124);
 }
 
-/* Підвал */
 .page-footer {
     text-align: center;
     color: rgb(132, 141, 151);
