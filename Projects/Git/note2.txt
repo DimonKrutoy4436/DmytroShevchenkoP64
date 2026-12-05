@@ -1,0 +1,41 @@
+Правило використання cli:
+<commandName> args --flag1 arg1 -flag2 arg2
+
+Відносний шлях та абсолютний шлях
+Відносний шлях будується відносно якоїсь папки.  Як правило будується відносно поточної папки, тобто та папка у якій ми знаходимось
+Місцеположення:C:\Users\Lenovo> 
+C:\Users\Lenovo> 
+.\ це початок відносного шляху
+
+.\ = C:\Users\Lenovo
+.\NewFolder\file.txt (C:\Users\Lenovo\NewFolder\file.txt)
+.\file.txt => C:\Users\Lenovo\file.txt
+
+Змінюємо Місцеположення
+C:\Users\Lenovo\NewFolder>
+.\ = C:\Users\Lenovo\NewFolder
+.\file.txt => :\Users\Lenovo\NewFolder\file.txt
+C:\Users\
+
+Абсолютний шлях - містить щу собі повну адресу до файла включючи мітку диска, наприклад:
+D:\ImportantFile.txt
+C:\Users\Lenovo\NewFolder\file.txt
+
+Стрілочки: Вгору - показує попередню команду
+Вниз - наступну команду
+
+Tab - дозволяє автодоповнювати команди
+
+Win+R>powershell>Ctrl+Shift+Enter дозволяє відкрити Powershell у режимі адміністратора
+
+Нові команди:
+Копіювання файлів
+cp(copy)
+cp <oldFilePath> <newFilePath>
+
+перейменування або перенос файлу
+mv <fileName|filePath> <newPlacePath|newName>
+
+Як встановити Git
+Відкриваємо powershell від імені Адміністратора
+winget install --id Git.Git -e --source winget
