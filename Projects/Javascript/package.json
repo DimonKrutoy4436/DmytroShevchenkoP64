@@ -1,0 +1,21 @@
+{
+  "name": "dmytroshevchenkop64",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DimonKrutoy4436/DmytroShevchenkoP64.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DimonKrutoy4436/DmytroShevchenkoP64/issues"
+  },
+  "homepage": "https://github.com/DimonKrutoy4436/DmytroShevchenkoP64#readme"
+}
