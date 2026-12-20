@@ -4,14 +4,14 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "run": "node."
+    "run": "node index.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/DimonKrutoy4436/DmytroShevchenkoP64.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "DimonKrutoy4436 <dima.sh281209@gmail.com>",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
