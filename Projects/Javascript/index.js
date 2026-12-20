@@ -6,3 +6,5 @@ console.log('Hello\tWorld')
 console.log ("\"Apple\" \'is\' \`the\` comp\vany \\\\ .")
 console.log("🤣")
 console.log('\u00A9') // Виведе в консоль: ©
+console.log('\u{1F680}') // Виведе в консоль: 🚀
+
